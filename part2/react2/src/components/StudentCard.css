@@ -1,0 +1,9 @@
+.studentcard{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    border-radius: 5px;
+    margin: 10px;
+    justify-content: space-between;
+}
